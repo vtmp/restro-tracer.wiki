@@ -1,4 +1,3 @@
-## Business
 ```
 attributes.Ambience.divey
 attributes.Dietary Restrictions.vegan
