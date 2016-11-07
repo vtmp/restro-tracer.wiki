@@ -1,5 +1,6 @@
 # Data Understanding
-### Some ideas:
+
+### Next Tasks
 
 #### Dina:
 user.csv
@@ -10,6 +11,7 @@ reviews.csv
 #### Jud & Valerian
 business.csv
 
+### Some ideas:
 How many users we have,
 How many reviews and restaurants, average review rating of users, and restaurants (max, min)
 
