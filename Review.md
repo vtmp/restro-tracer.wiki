@@ -1,3 +1,4 @@
+```
 user_id
 review_id
 text
@@ -8,3 +9,4 @@ stars
 date
 type
 votes.useful
+```
