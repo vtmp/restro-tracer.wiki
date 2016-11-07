@@ -1,0 +1,10 @@
+user_id
+review_id
+text
+votes.cool
+business_id
+votes.funny
+stars
+date
+type
+votes.useful
