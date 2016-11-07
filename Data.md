@@ -1,6 +1,15 @@
 # Data Understanding
 ### Some ideas:
 
+#### Dina:
+user.csv
+
+#### Rachelle:
+reviews.csv
+
+#### Jud & Valerian
+business.csv
+
 How many users we have,
 How many reviews and restaurants, average review rating of users, and restaurants (max, min)
 
