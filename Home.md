@@ -5,8 +5,7 @@ There are thousands of tutorials in the internet. If you like an interactive cou
 ### Some Ideas about Recommendation Systems
 Some insights from a machine learning lecture
 
-[10 Min Introduction](https://www.youtube.com/watch?v=mbyG85GZ0PI&feature=youtu.be&t=249)
-
+[10 Min Introduction](https://www.youtube.com/watch?v=mbyG85GZ0PI&feature=youtu.be&t=249), 
 [5 Min Approach](https://www.youtube.com/watch?v=Ih5Mr93E-2c&feature=youtu.be&t=880)
 
 More about this approach
