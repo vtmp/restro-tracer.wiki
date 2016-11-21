@@ -1,6 +1,6 @@
 # Get Things Started
 ### Learn Python
-There are thousands of tutorials in the internet. If you like an interactive course you can pick https://www.codecademy.com/learn/python. Note that this course uses **python2** that is slightly different to **python3** syntax.
+There are thousands of tutorials in the internet. If you like an interactive course you can pick https://courses.edx.org/courses/course-v1:Microsoft+DAT208x+6T2016/info in combination with https://www.datacamp.com/courses/intermediate-python-for-data-science
 
 ### Some Ideas about Recommendation Systems
 Some insights from a machine learning lecture
